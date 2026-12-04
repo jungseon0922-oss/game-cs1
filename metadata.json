@@ -1,0 +1,6 @@
+{
+  "name": "심야 편의점: 진상 감별사",
+  "description": "심야 편의점 알바생이 되어 손님의 신분증, 영수증, 상품에서 모순을 찾아 승인·거절하는 단일 HTML 추리 웹 게임입니다.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
